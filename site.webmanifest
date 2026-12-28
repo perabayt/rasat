@@ -1,0 +1,24 @@
+{
+  "name": "RASAT · Belediyeler için saha verisi ve raporlama",
+  "short_name": "Rasat",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#1a0b21",
+  "theme_color": "#7a2b8f",
+  "icons": [
+    {
+      "src": "simge-kutu-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "simge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
